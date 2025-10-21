@@ -19,7 +19,8 @@ class TableHelper():
   def set_style(self, style):
     self.table.set_style(style)
 
-  def print(self):
+def print(self):
+    """TODO: Implement this function"""
     print(self.table)
 
 class MarkdownTableHelper(TableHelper):
